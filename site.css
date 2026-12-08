@@ -1,0 +1,112 @@
+/* HostToolShelf. System fonts, nothing loaded from other sites. */
+:root{--bg:#fbfaf7;--panel:#f1efe9;--line:#dcd8cf;--ink:#1c1f23;--muted:#5b6168;--accent:#0f6b6b;--accent-dark:#0b5252;
+  --ok-bg:#e6f2ef;--ok-ink:#0f5a4a;--ok-line:#b9d9d0;--amber-bg:#fff4e0;--amber-ink:#7a4b00;--amber-line:#ecc98a;--grey:#eceae4}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent)}
+a:hover{color:var(--accent-dark)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+.top{border-bottom:1px solid var(--line);background:#fff}
+.top .in,footer .in{max-width:1080px;margin:0 auto;padding:12px 20px}
+.top .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px}
+.brand{display:flex;align-items:center;gap:8px;font-size:20px;font-weight:700;color:var(--ink);text-decoration:none;min-height:44px}
+.mark{width:28px;height:28px}
+.top nav{display:flex;flex-wrap:wrap;gap:0 14px}
+.top nav a{display:inline-flex;align-items:center;min-height:44px;font-size:16px;text-decoration:none;color:var(--ink)}
+.top nav a:hover{color:var(--accent)}
+.top nav a[aria-current=page]{color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:5px}
+
+main{margin:0 auto;padding:28px 20px 48px}
+main.wide{max-width:1080px}
+main.text{max-width:720px}
+h1{font-size:30px;line-height:1.2;margin:0 0 10px}
+h2{font-size:22px;line-height:1.3;margin:40px 0 10px}
+h3{font-size:18px;line-height:1.3;margin:0 0 4px}
+.lead{max-width:68ch;color:var(--muted);margin:0 0 16px}
+.small{font-size:15px;color:var(--muted)}
+.disc{background:var(--amber-bg);border:1px solid var(--amber-line);color:var(--amber-ink);padding:10px 14px;margin:0 0 22px;font-size:16px;border-radius:6px}
+.disc a{color:var(--amber-ink);font-weight:600}
+.how{font-size:15px;color:var(--muted);max-width:80ch;margin:0 0 14px}
+.public{font-size:15px;color:var(--muted);margin:28px 0 0}
+
+/* home */
+.shelves{display:grid;gap:12px;margin:0 0 8px}
+.shelf{display:flex;gap:14px;align-items:flex-start;padding:16px;border:1px solid var(--line);border-radius:6px;background:#fff;text-decoration:none;color:var(--ink)}
+.shelf:hover{border-color:var(--accent)}
+.shelf b{display:block;font-size:20px;color:var(--accent)}
+.shelf span span{display:block;font-size:16px;color:var(--ink)}
+.shelf small{display:block;font-size:15px;color:var(--muted);margin-top:4px}
+.ic{flex:none;width:26px;height:26px;margin-top:4px;fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.diff{padding-left:20px;max-width:68ch}
+.diff li{margin:6px 0}
+
+/* tool rows: stacked blocks on a phone, a table from 900px */
+.thead{display:none}
+.tool{border-top:1px solid var(--line);padding:18px 0;scroll-margin-top:12px}
+.tool:last-of-type{border-bottom:1px solid var(--line)}
+.c{margin:0 0 10px;font-size:16px}
+.k{display:block;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.name p{margin:0;font-size:16px;color:var(--muted)}
+.price b{display:block;font-size:20px;line-height:1.3;font-variant-numeric:tabular-nums}
+.price small{display:block;font-size:15px;color:var(--muted);line-height:1.45;margin-top:2px}
+.price.nc b{font-size:17px;color:var(--muted)}
+.go{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.badge{display:inline-block;font-size:14px;font-weight:600;padding:3px 9px;border-radius:6px;background:var(--ok-bg);color:var(--ok-ink);border:1px solid var(--ok-line)}
+.badge.old{background:var(--amber-bg);color:var(--amber-ink);border-color:var(--amber-line)}
+.badge.none{background:var(--grey);color:var(--ink);border-color:var(--line)}
+.visit{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;padding:8px 14px;border-radius:6px;background:var(--accent);color:#fff;font-weight:600;font-size:16px;text-decoration:none;text-align:center}
+.visit:hover{background:var(--accent-dark);color:#fff}
+.url{display:none}
+.tag{font-size:14px;font-weight:600;padding:2px 9px;border-radius:6px;background:var(--grey);border:1px solid var(--line)}
+.more{font-size:16px}
+.more p{margin:4px 0}
+.more .note{color:var(--amber-ink)}
+.freebox{border:1px solid var(--line);background:var(--panel);padding:12px 14px;border-radius:6px;margin:22px 0 0;font-size:16px}
+.after{font-size:16px;margin:14px 0 0}
+@media (min-width:900px){
+  main{padding:40px 32px 64px}
+  h1{font-size:40px}
+  h2{font-size:26px}
+  .shelves{grid-template-columns:repeat(2,1fr)}
+  .thead,.tool{display:grid;grid-template-columns:1.25fr 1.35fr 1.2fr 1.2fr 190px;gap:20px}
+  .thead{padding:8px 0;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);border-bottom:2px solid var(--line)}
+  .tool:first-of-type{border-top:0}
+  .c{margin:0}
+  .c .k{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .visit{min-height:40px;padding:6px 12px}
+  .more{grid-column:1/-1;margin-top:-4px}
+}
+
+/* who pays us */
+table.pays{width:100%;border-collapse:collapse;font-size:16px;margin:8px 0}
+.pays th{text-align:left;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);border-bottom:2px solid var(--line);padding:8px 6px}
+.pays td{border-bottom:1px solid var(--line);padding:8px 6px}
+
+footer{border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+footer .in{padding:18px 20px 28px}
+
+@media print{
+  html,body{background:#fff;font-size:11pt}
+  .top nav,.visit{display:none}
+  main{padding:0;max-width:none}
+  h1{font-size:20pt}
+  .lead,.how{margin-bottom:6pt}
+  .disc{margin-bottom:8pt;padding:6pt 8pt;font-size:10pt}
+  .thead,.tool{display:grid;grid-template-columns:1.2fr 1.35fr 1.2fr 1.2fr 1fr;gap:10pt}
+  .thead{font-size:8pt;font-weight:600;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--line);padding-bottom:4pt}
+  .tool{break-inside:avoid;padding:8pt 0;font-size:10pt}
+  .c{margin:0;font-size:10pt}
+  .c .k{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .price b{font-size:11pt}
+  .price small,.name p{font-size:9.5pt}
+  .more{grid-column:1/-1;font-size:10pt}
+  .more p{margin:1pt 0}
+  .go{gap:4pt}
+  .badge,.tag{font-size:8.5pt;padding:1pt 5pt}
+  .freebox,.after,.public{font-size:10pt;margin-top:8pt}
+  footer .in{padding:6pt 0 0}
+  .url{display:block;font-size:9pt;color:var(--ink);overflow-wrap:anywhere}
+  .disc,.badge,.tag,.freebox{background:#fff}
+}
